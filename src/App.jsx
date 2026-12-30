@@ -7,11 +7,11 @@ import FoodForm from "./components/FoodForm.jsx";
 import FoodList from "./components/FoodList.jsx";
 
 const INITIAL_FOODS = [
-  { id: 1, nama: "Nasi Ayam Bakar", tersedia: true },
-  { id: 2, nama: "Tempe Orek", tersedia: true },
-  { id: 3, nama: "Es Teh Manis", tersedia: false },
-  { id: 4, nama: "Ayam Geprek", tersedia: true },
-  { id: 5, nama: "Bakso Urat", tersedia: false },
+  { id: 1, nama: "Nasi Ayam Bakar", harga: 18000, tersedia: true },
+  { id: 2, nama: "Tempe Orek", harga: 7000, tersedia: true },
+  { id: 3, nama: "Es Teh Manis", harga: 5000, tersedia: false },
+  { id: 4, nama: "Ayam Geprek", harga: 15000, tersedia: true },
+  { id: 5, nama: "Bakso Urat", harga: 16000, tersedia: false },
 ];
 
 export default function App() {
